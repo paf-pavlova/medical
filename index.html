@@ -64,6 +64,9 @@
     {"@type":"Question","name":"Нужен ли сайт для запуска продвижения в ВКонтакте?","acceptedAnswer":{"@type":"Answer","text":"Не обязательно. Вся цепочка работает внутри ВКонтакте: сообщество, чат-бот и лид-форма. Если сайт есть, свяжем заявки с Яндекс Метрикой для точной аналитики."}},
     {"@type":"Question","name":"Зачем клинике чат-бот с подпиской на акции?","acceptedAnswer":{"@type":"Answer","text":"Чат-бот собирает базу заинтересованных пациентов и согласие на рассылку. Акции месяца уходят по этой базе без затрат на новый охват."}},
     {"@type":"Question","name":"Какой бюджет нужен на таргетированную рекламу клиники в ВК?","acceptedAnswer":{"@type":"Answer","text":"Рекомендуемый минимальный рекламный бюджет для г. Иркутск — 40 000 ₽. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет."}},
+    {"@type":"Question","name":"Сколько стоит заявка в медицинской нише?","acceptedAnswer":{"@type":"Answer","text":"В Иркутске цена обращения колеблется от 700 до 1 500 ₽. Точный ориентир зависит от услуги, конкуренции и сезона — уточняем на брифинге."}},
+    {"@type":"Question","name":"Сколько времени занимает подготовка к запуску?","acceptedAnswer":{"@type":"Answer","text":"На подготовку к запуску рекламы закладываем 4–5 рабочих дней. После согласования — запуск."}},
+    {"@type":"Question","name":"Как проходит оплата?","acceptedAnswer":{"@type":"Answer","text":"Подготовка рекламной кампании начинается после 70% или 100% предоплаты. После регистрации рекламного кабинета, подготовки к запуску и согласования всех заголовков, текстов и картинок вносится оставшаяся часть оплаты. В течение месяца ведётся работа по мониторингу и оптимизации кампании, предоставляются еженедельные отчёты."}},
     {"@type":"Question","name":"Как соблюдаются требования к рекламе медицинских услуг?","acceptedAnswer":{"@type":"Answer","text":"Тексты и креативы готовятся с учётом ограничений для медицинских услуг: без обещаний гарантированного излечения и запрещённых формулировок."}},
     {"@type":"Question","name":"Что происходит с заявками после лид-формы?","acceptedAnswer":{"@type":"Answer","text":"Заявки с контактами приходят клинике — она связывается с пациентом и закрывает его в работу. Со стороны маркетолога предоставляется статистика по заявкам."}}
   ]
@@ -88,7 +91,7 @@
   }
   .container{max-width:1080px;margin:0 auto;padding:0 24px}
 
-  /* ===== HERO ===== */
+  /* HERO */
   .hero{
     background:radial-gradient(1200px 500px at 85% -10%,#dbe9ff 0%,transparent 60%),
                linear-gradient(180deg,#f2f6ff 0%,var(--bg) 100%);
@@ -113,12 +116,12 @@
   .hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
   .tag{background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:100px;font-size:13px;color:var(--ink-soft);box-shadow:var(--shadow)}
 
-  /* ===== SECTIONS ===== */
+  /* SECTIONS */
   section{padding:56px 0}
   .section-title{font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin-bottom:10px;font-weight:800}
   .section-sub{color:var(--ink-soft);max-width:680px;margin-bottom:32px;font-size:15px}
 
-  /* ===== CARDS ===== */
+  /* CARDS */
   .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
@@ -126,7 +129,7 @@
   .card h3{font-size:16px;margin-bottom:8px;letter-spacing:-.01em}
   .card p{font-size:14px;color:var(--ink-soft)}
 
-  /* ===== FUNNEL ===== */
+  /* FUNNEL — ЭТАПЫ ПРОДВИЖЕНИЯ */
   .funnel{display:flex;flex-direction:column;gap:16px}
   .f-step{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
@@ -142,7 +145,42 @@
   .f-tags span{font-size:12px;color:var(--accent-deep);background:var(--accent-soft);padding:5px 11px;border-radius:100px;font-weight:600}
   .f-result{margin-top:12px;font-size:13px;color:var(--mint-ink);background:var(--mint);border-radius:10px;padding:8px 14px;display:inline-block;font-weight:600}
 
-  /* ===== ADS ===== */
+  /* ЭТАПЫ СОТРУДНИЧЕСТВА */
+  .coop-list{display:flex;flex-direction:column;gap:12px}
+  .coop-item{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 22px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:16px;
+  }
+  .coop-icon{
+    width:40px;height:40px;border-radius:11px;flex-shrink:0;
+    background:var(--accent-soft);color:var(--accent-deep);
+    display:flex;align-items:center;justify-content:center;font-size:19px;
+  }
+  .coop-item h3{font-size:15.5px;margin:0}
+  .coop-note{
+    margin-top:18px;background:var(--mint);color:var(--mint-ink);
+    border-radius:14px;padding:16px 20px;font-size:14px;font-weight:600;
+    display:flex;align-items:center;gap:10px;
+  }
+
+  /* УСЛОВИЯ ОПЛАТЫ */
+  .pay-list{display:flex;flex-direction:column;gap:14px}
+  .pay-step{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 24px;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
+  }
+  .pay-num{
+    width:36px;height:36px;border-radius:10px;flex-shrink:0;
+    background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:15px;
+  }
+  .pay-step h3{font-size:15.5px;margin-bottom:4px}
+  .pay-step p{font-size:14px;color:var(--ink-soft)}
+
+  /* ADS */
   .ads{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .ad{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
   .ad-img{aspect-ratio:16/9;background:linear-gradient(135deg,#eaf2ff,#dbe9ff);display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--accent-deep)}
@@ -151,7 +189,7 @@
   .ad-body .ad-text{font-size:12.5px;color:var(--ink-soft);margin-bottom:8px}
   .ad-body .ad-btn{display:inline-block;font-size:12px;font-weight:700;color:var(--accent-deep);background:var(--accent-soft);padding:5px 12px;border-radius:8px}
 
-  /* ===== PLANS ===== */
+  /* PLANS */
   .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
   .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column}
   .plan.featured{border:2px solid var(--accent);position:relative}
@@ -164,17 +202,12 @@
   .plan li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
 
   .budget-note{
-    margin-top:22px;
-    background:var(--mint);
-    color:var(--mint-ink);
-    border-radius:14px;
-    padding:16px 20px;
-    font-size:14px;
-    line-height:1.5;
+    margin-top:22px;background:var(--mint);color:var(--mint-ink);
+    border-radius:14px;padding:16px 20px;font-size:14px;line-height:1.5;
   }
   .budget-note strong{font-weight:700}
 
-  /* ===== FAQ ===== */
+  /* FAQ */
   .faq{display:flex;flex-direction:column;gap:12px}
   details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;box-shadow:var(--shadow)}
   summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -183,7 +216,7 @@
   details[open] summary::after{content:"–"}
   details p{margin-top:12px;font-size:14px;color:var(--ink-soft)}
 
-  /* ===== CTA ===== */
+  /* CTA */
   .cta{background:linear-gradient(140deg,var(--accent) 0%,var(--accent-deep) 100%);color:#fff;border-radius:24px;padding:48px 40px;display:flex;justify-content:space-between;align-items:center;gap:32px;box-shadow:0 16px 40px rgba(21,84,192,.28)}
   .cta h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin-bottom:8px}
   .cta p{color:rgba(255,255,255,.88);font-size:15px;max-width:560px}
@@ -197,7 +230,7 @@
   .cta-btn-phone{background:#fff;color:var(--ink)}
   .cta-btn-phone:hover{background:#f2f6ff}
 
-  /* ===== CONTACTS / FOOTER ===== */
+  /* CONTACTS / FOOTER */
   .contacts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:14px 0 4px}
   .contact-link{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--ink-soft);text-decoration:none;background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:100px;box-shadow:var(--shadow);transition:border-color .2s,color .2s}
   .contact-link:hover{border-color:var(--accent);color:var(--accent-deep)}
@@ -208,7 +241,7 @@
   footer strong{color:var(--ink-soft)}
   .note{font-size:12px;color:var(--muted);margin-top:14px}
 
-  /* ===== АДАПТИВ ===== */
+  /* АДАПТИВ */
   @media (max-width:900px){
     .grid-3,.ads,.plans{grid-template-columns:1fr 1fr}
     .cta{flex-direction:column;align-items:flex-start}
@@ -276,7 +309,7 @@
   </div>
 </section>
 
-<!-- ЭТАПЫ -->
+<!-- ЭТАПЫ ПРОДВИЖЕНИЯ (воронка) -->
 <section id="steps" style="padding-top:0" aria-labelledby="steps-title">
   <div class="container">
     <h2 id="steps-title" class="section-title">Этапы продвижения клиники в ВКонтакте</h2>
@@ -323,6 +356,53 @@
         </div>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<!-- ЭТАПЫ СОТРУДНИЧЕСТВА (организационные) -->
+<section id="cooperation" style="padding-top:0" aria-labelledby="coop-title">
+  <div class="container">
+    <h2 id="coop-title" class="section-title">Этапы сотрудничества</h2>
+    <p class="section-sub">Организационный процесс от первого шага до запуска рекламы.</p>
+    <div class="coop-list">
+      <div class="coop-item"><span class="coop-icon" aria-hidden="true">📄</span><h3>Подписание договора</h3></div>
+      <div class="coop-item"><span class="coop-icon" aria-hidden="true">💳</span><h3>Получение предоплаты</h3></div>
+      <div class="coop-item"><span class="coop-icon" aria-hidden="true">📊</span><h3>Настройка веб-аналитики</h3></div>
+      <div class="coop-item"><span class="coop-icon" aria-hidden="true">⚡</span><h3>Подготовка к запуску рекламы</h3></div>
+      <div class="coop-item"><span class="coop-icon" aria-hidden="true">🚀</span><h3>Запуск рекламы</h3></div>
+    </div>
+    <p class="coop-note">⏱ На подготовку к запуску рекламы закладываем 4–5 рабочих дней.</p>
+  </div>
+</section>
+
+<!-- УСЛОВИЯ ОПЛАТЫ -->
+<section id="payment" style="padding-top:0" aria-labelledby="pay-title">
+  <div class="container">
+    <h2 id="pay-title" class="section-title">Условия оплаты</h2>
+    <p class="section-sub">Прозрачная схема расчётов и ведения кампании.</p>
+    <div class="pay-list">
+      <div class="pay-step">
+        <div class="pay-num" aria-hidden="true">1</div>
+        <div>
+          <h3>Предоплата 70% или 100%</h3>
+          <p>Подготовка рекламной кампании начинается после 70% или 100% предоплаты.</p>
+        </div>
+      </div>
+      <div class="pay-step">
+        <div class="pay-num" aria-hidden="true">2</div>
+        <div>
+          <h3>Остаток после согласования</h3>
+          <p>После регистрации рекламного кабинета, подготовки к запуску и согласования всех заголовков, текстов и картинок вносится оставшаяся часть оплаты (30%).</p>
+        </div>
+      </div>
+      <div class="pay-step">
+        <div class="pay-num" aria-hidden="true">3</div>
+        <div>
+          <h3>Ведение и отчёты</h3>
+          <p>На протяжении месяца осуществляется работа по ведению, мониторингу и оптимизации рекламной кампании. Предоставляются еженедельные отчёты.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -402,6 +482,18 @@
     <p class="budget-note">
       <strong>Рекомендуемый минимальный рекламный бюджет</strong> для г. Иркутск — 40 000 ₽. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет.
     </p>
+    <div class="grid-2" style="margin-top:20px">
+      <div class="card">
+        <div class="icon" aria-hidden="true">💵</div>
+        <h3>Стоимость заявки в нише</h3>
+        <p>В медицинской тематике (Иркутск) цена обращения колеблется <strong>от 700 до 1 500 ₽</strong>. Точный ориентир зависит от услуги, конкуренции и сезона — уточняем на брифинге.</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">⏱</div>
+        <h3>Срок подготовки к запуску</h3>
+        <p>На упаковку сообщества, настройку чат-бота, подготовку креативов и лид-формы уходит <strong>4–5 рабочих дней</strong>. После согласования — запуск.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -444,6 +536,18 @@
       <details>
         <summary>Какой бюджет нужен на таргетированную рекламу клиники в ВК?</summary>
         <p>Рекомендуемый минимальный рекламный бюджет для г. Иркутск — 40 000 ₽. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет.</p>
+      </details>
+      <details>
+        <summary>Сколько стоит заявка в медицинской нише?</summary>
+        <p>В Иркутске цена обращения колеблется от 700 до 1 500 ₽. Точный ориентир зависит от услуги, конкуренции и сезона — уточняем на брифинге.</p>
+      </details>
+      <details>
+        <summary>Сколько времени занимает подготовка к запуску?</summary>
+        <p>На подготовку к запуску рекламы закладываем 4–5 рабочих дней. После согласования — запуск.</p>
+      </details>
+      <details>
+        <summary>Как проходит оплата?</summary>
+        <p>Подготовка рекламной кампании начинается после 70% или 100% предоплаты. После регистрации рекламного кабинета, подготовки к запуску и согласования всех заголовков, текстов и картинок вносится оставшаяся часть оплаты. В течение месяца ведётся работа по мониторингу и оптимизации кампании, предоставляются еженедельные отчёты.</p>
       </details>
       <details>
         <summary>Как соблюдаются требования к рекламе медицинских услуг?</summary>
